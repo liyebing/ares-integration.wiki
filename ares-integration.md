@@ -79,4 +79,3 @@ spring-config.xml配置文件如下：
 比如，DAO接口，Thrift接口上层封装一层service实现类，仅仅wraper接口DAO，接口Thrift,不写其他业务逻辑。其实按照分层要求，这也是应该实现的。
 比如上面例程里面没有直接MOCK  DAO接口而是mock的DAO上层封装类  SellSrcFeeRuleServiceImpl。
 （2）目前MOCK框架只支持 JMockit，不是JMOCK，是JMockit 。这不算缺点，JMockit的功能是所有MOCK框架里面最强大的，是其余所有MOCK框架功能的超集
- 1. 
